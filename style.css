@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=Agbalumo&family=Anton&family=Arimo:ital,wght@0,400..700;1,400..700&family=Audiowide&family=BBH+Bogle&family=Bad+Script&family=Bangers&family=Berkshire+Swash&family=Betania+Patmos&family=Black+Ops+One&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bruno+Ace+SC&family=Cardo:ital,wght@0,400;0,700;1,400&family=Castoro+Titling&family=Caveat:wght@400..700&family=Cinzel:wght@400..900&family=Cookie&family=Courgette&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Croissant+One&family=Dancing+Script:wght@400..700&family=Delius&family=Elsie:wght@400;900&family=Felipa&family=Gorditas:wght@400;700&family=Grand+Hotel&family=Gravitas+One&family=Instrument+Serif:ital@0;1&family=Isometra&family=Italianno&family=Kaushan+Script&family=Kavoon&family=Kelly+Slab&family=Limelight&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=MedievalSharp&family=Merienda:wght@300..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Moon+Dance&family=Norican&family=Nosifer&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Original+Surfer&family=Paprika&family=Permanent+Marker&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Playball&family=Playwrite+AU+SA:wght@100..400&family=Playwrite+BR+Guides&family=Playwrite+NZ+Basic:wght@100..400&family=Protest+Guerrilla&family=Protest+Revolution&family=Protest+Riot&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rock+Salt&family=Rye&family=Sacramento&family=Sirin+Stencil&family=Smooch+Sans:wght@100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Syncopate:wght@400;700&family=Tagesschrift&family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&family=Vampiro+One&family=Viga&family=Wittgenstein:ital,wght@0,400..900;1,400..900&family=Yeseva+One&family=Zen+Dots&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background: linear-gradient(
+        135deg,
+        #050816 0%,
+        #0B1930 45%,
+        #07111F 100%
+    );
+
+    color: #F8FAFC;
+    min-height: 100vh;
+}
+
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 35px;
+
+
+
+    background: linear-gradient(
+        100deg,
+        #020617 0%,
+        #102A43 50%,
+        #164E63 100%
+    );
+
+    border-bottom: 1px solid #22D3EE;
+
+    box-shadow: 0 5px 25px rgba(8, 145, 178, 0.15);
+}
+
+
+
+.logo {
+    color: #22D3EE;
+      font-family: "Rye", serif;
+font-size: 20px;
+  font-weight: 400;
+    text-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+    letter-spacing: 2px;
+}
+
+
+
+
+nav ul a {
+    color: #E0F2FE;
+    text-decoration: none;
+    transition: 0.3s ;
+      font-family: "Protest Guerrilla", sans-serif;
+      letter-spacing: 1.5px;
+}
+
+nav ul a:hover {
+    color: #22D3EE;
+}
+
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hero {
+    margin: 50px;
+    min-height: 350px;
+    padding: 60px;
+    border-radius: 25px;
+    background: linear-gradient(
+        250deg,
+        #1D4ED8,
+        #102A43,
+        #07090F
+    );
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-right: 4px solid #550A35;
+    border-bottom: 4px solid #4B0150;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+
+}
+
+.hero h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: "Castoro Titling", serif;
+}
+.hero h1 span{
+    color: palegreen;
+}
+.hero p{
+    color: #f8ffbc;
+    margin-bottom: 25px;
+    line-height: 1.6;
+      font-family: "Moon Dance", cursive;
+}
+.hero a{
+    display: inline-block;
+    background: linear-gradient(170deg,#38ACEC,#151B54);
+    padding: 13px 28px;
+    color:#000000;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+     font-family: "Zen Dots", sans-serif;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+
+}
+.hero img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 40px #E7A1B0;
+}
+section{
+    padding: 30px;
+}
+.section-title{
+    font-size: 27px;
+    margin-bottom: 25px;
+color: rgb(255, 250, 251);
+font-family: "MedievalSharp", cursive;
+}
+.section-title span{
+    color: palegreen;
+}
+.song-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+.song-card{
+    background: #2b2b4f;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.song-card:hover{
+    transform: translateX(-8px);
+    background:#164E63;
+}
+.song-card img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.song-card h3{
+    margin-top: 15px;
+    font-size: 18px;
+ font-family: "Cinzel", serif;
+}
+.song-card p{
+    color: black;
+    font-size: 12px;
+    margin: 8px 0 15px;
+      font-family: "Philosopher", sans-serif;
+  font-weight: 500;
+}
+.song-card audio{
+    width: 100%;
+    height: 35px;
+    
+}
+.artist-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    text-align: center;
+}
+.artist img{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+box-shadow: 0 0 40px #5b1524;    
+}
+.artist img:hover{
+    transform: translateY(-8px);
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0 0 40px #E7A1B0; 
+}
+.artist h2{
+ font-family: "Crimson Text", serif;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+
+
+.banner {
+    margin: 30px;
+    padding: 50px 35px;
+    text-align: center;
+    border-radius: 25px;
+
+    background: linear-gradient(
+        280deg,
+        #0F172A 0%,
+        #164E63 35%,
+        #0891B2 70%,
+        #22D3EE 100%
+    );
+
+    border-top: 1px solid rgba(34, 211, 238, 0.3);
+        border-left: 1px solid rgba(34, 211, 238, 0.3);
+
+    box-shadow: 0 10px 35px rgba(8, 145, 178, 0.2);
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 45px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #020617,
+        #0B1120,
+        #111827
+    );
+
+    color: #94A3B8;
+
+    border-top: 1px solid #164E63;
+    box-shadow: 0 -8px 30px rgba(2, 6, 23, 0.4);
+}
+
+footer h3 {
+    color: #22D3EE;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #A5B4C5;
+}
+
+.p1 {
+    color: #22D3EE;
+}
+
+.p2 {
+    color: #94A3B8;
+}
+
+.p3 {
+    color: #67E8F9;
+}
+
+@media (max-width: 600px){
+    nav{
+        flex-direction: column;
+        gap: 50px;
+    }
+    nav ul{
+        gap: 45px;
+        font-size: 15px;
+    }
+    .hero{
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 35px 40px;
+        gap: 30px;
+    }
+    .hero h1{
+        font-size: 35px;
+    }
+    .song-container{
+        grid-template-columns: 1fr;
+    }
+    .artist-container{
+grid-template-columns: repeat(2,1fr);
+    }
+    .player{
+        padding: 12px;
+        gap: 10px;
+    }
+    @media (max-width:900px){
+        .song-container{
+            grid-template-columns: repeat(2,1fr);
+        }
+        .hero img{
+            width: 170px;
+            height: 170px;
+        }
+    }
+
+}
